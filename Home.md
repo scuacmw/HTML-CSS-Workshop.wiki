@@ -6,5 +6,5 @@ Here you will find more information, as well as helpful tools to guide you when 
 
 If any questions pop up, feel free to email any of us with any questions.
 
-Aastha (achawla@scu.edu) 
-Olivia (ofigueira@scu.edu)
+- Aastha (achawla@scu.edu) 
+- Olivia (ofigueira@scu.edu)
